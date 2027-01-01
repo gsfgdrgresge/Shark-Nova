@@ -8,7 +8,7 @@
 
 ## 下载
 
-- 测试 APK：见 [Releases](../../releases/latest)（`Shark-Nova.apk`）
+- 测试 APK：[`Shark-Nova.apk`](Shark-Nova.apk)（本仓库根目录，约 44 MB；下载页 [Releases](../../releases/tag/v2.6.20-nova.1)）
 - 补丁脚本：[`patch_shark_nova.py`](patch_shark_nova.py)
 
 `Shark-Nova.apk` SHA-256：
